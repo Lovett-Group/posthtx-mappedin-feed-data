@@ -1,38 +1,5 @@
 [
   {
-    "name": "DJ Night — DJ_Dave",
-    "externalId": "6a95eae85d3fdb3b7f92f9be",
-    "type": "event",
-    "startDate": 1795320000000,
-    "endDate": 1795338000000,
-    "showDate": 1794636000000,
-    "location": "art-club",
-    "description": "Art Club welcomes DJ_Dave, an electronic artist and producer who creates music live by writing code on stage, combining real-time sound synthesis, projected coding, and live vocals into a performance unlike anything else in electronic music.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a8dd326ca8b2d1827fdedff_Club-17_web.jpg"
-  },
-  {
-    "name": "Eden Church Houston: Sunday Service",
-    "externalId": "67ad0cca3430a3bc450b472e",
-    "type": "event",
-    "startDate": 1795357800000,
-    "endDate": 1795372200000,
-    "showDate": 1794722400000,
-    "location": "z-atrium",
-    "description": "Join Eden Church for service every Sunday!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
-  },
-  {
-    "name": "Mother Nature + The Everlasting Vibez | LIVE On The Docks",
-    "externalId": "6af7c0c261ae74f71be806af",
-    "type": "event",
-    "startDate": 1795388400000,
-    "endDate": 1795395600000,
-    "showDate": 1794722400000,
-    "location": "the-docks",
-    "description": "Mother Nature + The Everlasting Vibez LIVE Show on The Docks",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6af7c0bcbe4f4645428f9aa9_Orange%20Black%20Bold%20Modern%20Music%20Concert%20Event%20Flyer%20-%201cropresize.png"
-  },
-  {
     "name": "Trivia Tuesday: Thanksgiving Traditions and More",
     "externalId": "6afedc0322ed4d45a43e1115",
     "type": "event",
@@ -161,6 +128,17 @@
     "location": "outpost",
     "description": "Queen Legacy, the amazing Queen tribute band, takes the stage at Outpost, our rooftop pavilion, for a memorable performance on March 6th!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67b8fa1b619193506fe9b0a4_Queen%201_reduced.jpg"
+  },
+  {
+    "name": "Eden Church Houston: Sunday Service",
+    "externalId": "67ad0cca3430a3bc450b472e",
+    "type": "event",
+    "startDate": 1795962600000,
+    "endDate": 1795977000000,
+    "showDate": 1795327200000,
+    "location": "z-atrium",
+    "description": "Join Eden Church for service every Sunday!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
   },
   {
     "name": "Holiday Hula",
