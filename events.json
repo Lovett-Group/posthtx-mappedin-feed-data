@@ -130,6 +130,28 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6924ce257abbf1a3ceede800_web%20use.webp"
   },
   {
+    "name": "Santa Snowy Sundays",
+    "externalId": "66abe0a90447f50739208014",
+    "type": "event",
+    "startDate": 1795993200000,
+    "endDate": 1796004000000,
+    "showDate": 1795327200000,
+    "location": "skylawn",
+    "description": "Ho Ho Ho! Visit Santa on Skylawn every Sunday between Thanksgiving and Christmas! 🎅",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b0773c8ef2f283f8f349494_Santa.jpg"
+  },
+  {
+    "name": "Trivia Tuesday: How well do you know December?",
+    "externalId": "6b07430b2d6f09a828bd359f",
+    "type": "event",
+    "startDate": 1796169600000,
+    "endDate": 1796176800000,
+    "showDate": 1795500000000,
+    "location": "post-market",
+    "description": "Join us every Tuesday evening at POST Market for Trivia Tuesdays. Test your knowledge across a wide range of topics, from pop culture and movies to history and sports.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66c8a8f367c7e7fef3b5f6de_1.Trivia%20Night%20-%20Web.webp"
+  },
+  {
     "name": "93Q Star Party",
     "externalId": "6adababfa30e01009fd97cfa",
     "type": "event",
@@ -148,6 +170,6 @@
     "showDate": 1795500000000,
     "location": "art-club",
     "description": "Pause. Breathe. Return to your center. Join Reginald and Selena for Selestial Sacred Sound Sessions at the POST HTX, honoring the first connection that inspired their shared offering. Experience crystal singing bowls, gong vibrations, and stillness as we celebrate connection and community.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6aff23198af4d451bfed4233_998dd0_bb4467da5fcb44daa148885aeda74b61~mv2.avif"
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b06fe02911066433ee73785_selestial-sacred-sound-sessions.jpg"
   }
 ]
