@@ -170,5 +170,38 @@
     "showDate": 1795672800000,
     "location": "713-music-hall",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6acef4ee34f1db9221d8c1f9_Naughty%20or%20Nice%20Tour.webp"
+  },
+  {
+    "name": "LGBTQ+ Chamber of Commerce: First Friday Meet & Eat",
+    "externalId": "6aff3ff3e4bfce3ffa4b4714",
+    "type": "event",
+    "startDate": 1796407200000,
+    "endDate": 1796412600000,
+    "showDate": 1795759200000,
+    "location": "training-room",
+    "description": "Join us for a Meet & Eat as the LGBTQ+ Chamber of Commerce closes out the year with Chamber Impact Partner POST Houston . The format is simple: grab whatever calls to you, find a seat, and connect with Chamber members and guests over a great meal. It's a choose-your-own-adventure lunch, and there's no wrong answer! Come hungry, explore, and find your new favorite. HERE'S HOW IT WORKS... ✅ Each attendee covers their own meal. ✅ Seating is communal — we'll gather together once everyone has their food. ✅ Registration is requested — this helps us give the restaurant an accurate headcount so they can prepare. ✅ Some venues may add service charges or gratuity for larger groups. WHY ATTEND? ✅ Build new connections over one of Houston's most unique dining experiences. ✅ Support the Chamber's end-of-year community gathering. ✅ Discover something new — POST Market has a little something for everyone. WHAT TO BRING... Business cards (not required!) Appetite and curiosity A friend or colleague! (the more the merrier!) See more details on the Houston LGBTQ+ Chamber of Commerce's website .",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6aff3fde8f1878d2097eceda_1789663018949.jpg"
+  },
+  {
+    "name": "DJ Night — Ash Lauryn",
+    "externalId": "6ae21e228570584d967d53a5",
+    "type": "event",
+    "startDate": 1796443200000,
+    "endDate": 1796461200000,
+    "showDate": 1795759200000,
+    "location": "art-club",
+    "description": "House and techno DJ, curator, and cultural voice Ash Lauryn steps up to the decks at Art Club.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ae21de5396adbf818dd6ea2_Club-109%20-%20edit.jpg"
+  },
+  {
+    "name": "DJ Night — Ash Lauryn",
+    "externalId": "6acfef6974ca57fa6df7eb16",
+    "type": "event",
+    "startDate": 1796443200000,
+    "endDate": 1796461200000,
+    "showDate": 1795759200000,
+    "location": "art-club",
+    "description": "House and techno DJ, curator, and cultural voice Ash Lauryn steps up to the decks at Art Club.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a185c81acea3cfe4d299f27_Club-82_web.jpg"
   }
 ]
