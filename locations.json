@@ -1634,9 +1634,9 @@
       "eat-healthy-energy",
       "eat-sweet-treats"
     ],
-    "description": "Thrive Juices is the culmination of a necessity to address the neglected wellness of underserved communities and the desire for nutrient rich yet palatable juices, smoothies, and food that aid the HEART, MIND, BODY, and SOUL.",
+    "description": "Cold-pressed juices, smoothies, and açaí bowls in the heart of POST. Founded in 2020 by James Kelso, Thrive makes nutrient-dense food and drinks that actually taste good, for the heart, mind, body, and soul. Open early from 8am, with healthy catering and event activations available.",
     "detailsUrl": "https://www.posthtx.com/tenants/thrive-juices?utm_source=mappedin&utm_medium=map&utm_campaign=directory",
-    "telephone": "(346) 339-5554",
+    "telephone": "(281) 713-5160",
     "logoKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f50739207ff9_thrive_logo.webp",
     "headerImage": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f5073920844b_Thrive-4-2400w.webp",
     "tags": [
@@ -1683,8 +1683,7 @@
         "dayOfWeek": [
           "Monday",
           "Tuesday",
-          "Wednesday",
-          "Sunday"
+          "Wednesday"
         ]
       },
       {
@@ -1693,8 +1692,23 @@
         "closes": "22:00",
         "dayOfWeek": [
           "Thursday",
-          "Friday",
+          "Friday"
+        ]
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "opens": "09:00",
+        "closes": "22:00",
+        "dayOfWeek": [
           "Saturday"
+        ]
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "opens": "09:00",
+        "closes": "21:00",
+        "dayOfWeek": [
+          "Sunday"
         ]
       }
     ]
