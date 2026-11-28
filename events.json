@@ -1,26 +1,5 @@
 [
   {
-    "name": "Movie Night on the Lawn: The Nightmare Before Christmas",
-    "externalId": "6a5a8c084277077c3aef2f33",
-    "type": "event",
-    "startDate": 1795827600000,
-    "endDate": 1795834800000,
-    "showDate": 1795154400000,
-    "location": "lawn",
-    "description": "Come by POST for Movie Night on the Lawn! For this edition on our rooftop park, we'll be showing 'The Nightmare Before Christmas.'",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a5a8badfb04fce783e14dbc_Nightmare.jpg"
-  },
-  {
-    "name": "WWE/AAA Presents: AAA LIVE TOUR",
-    "externalId": "6ac33ffe505bd2284855c00f",
-    "type": "event",
-    "startDate": 1795834800000,
-    "endDate": 1795845599999,
-    "showDate": 1795154400000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac33fce41c8920e09764ee5_wwe.jpg"
-  },
-  {
     "name": "DJ Night — Yamagucci",
     "externalId": "6adfd09461fe23c0d918745e",
     "type": "event",
@@ -203,5 +182,49 @@
     "location": "art-club",
     "description": "House and techno DJ, curator, and cultural voice Ash Lauryn steps up to the decks at Art Club.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a185c81acea3cfe4d299f27_Club-82_web.jpg"
+  },
+  {
+    "name": "Revival Free Pilates Class",
+    "externalId": "68d8324581d25ea45123dc1f",
+    "type": "event",
+    "startDate": 1796487300000,
+    "endDate": 1796490000000,
+    "showDate": 1795845600000,
+    "location": "skylawn",
+    "description": "We've partnered with Revival Pilates for FREE Mat Pilates!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68d83210a473574751d664b0_Revival%20Pilates.webp"
+  },
+  {
+    "name": "Black Swan Free Yoga",
+    "externalId": "6908c1a0c9fe31bf0a309bb4",
+    "type": "event",
+    "startDate": 1796491800000,
+    "endDate": 1796495400000,
+    "showDate": 1795845600000,
+    "location": "skylawn",
+    "description": "We've partnered with Black Swan Yoga to bring Free Yoga Sessions to the rooftop.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f5073920840b_Leonid_Furmansky_OMA_POST_Prelims_%2031-2_small.webp"
+  },
+  {
+    "name": "Spring Woods High School Choir Holiday Performance",
+    "externalId": "6b084d1340f229e365cab5f1",
+    "type": "event",
+    "startDate": 1796511600000,
+    "endDate": 1796515200000,
+    "showDate": 1795845600000,
+    "location": "skylawn",
+    "description": "Join us for an amazing holiday performance on Skylawn by the Spring Woods High School Choir!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b084b4fc7b7a821bdcf5c0b_Spring%20Woods.png"
+  },
+  {
+    "name": "DJ Night — D.Dan",
+    "externalId": "6ae21d238be5848ec999e75b",
+    "type": "event",
+    "startDate": 1796529600000,
+    "endDate": 1796547600000,
+    "showDate": 1795845600000,
+    "location": "art-club",
+    "description": "GULP! welcomes D.Dan, the Berlin-based techno artist working at the the intersection of raw grooves, slippery psychedelia, and mutant-machine paranoia.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a28255dd950c744697c4af2_Club-67_web.jpg"
   }
 ]
