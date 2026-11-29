@@ -1,70 +1,5 @@
 [
   {
-    "name": "DJ Night — Yamagucci",
-    "externalId": "6adfd09461fe23c0d918745e",
-    "type": "event",
-    "startDate": 1795838400000,
-    "endDate": 1795856400000,
-    "showDate": 1795154400000,
-    "location": "art-club",
-    "description": "Yamagucci makes his Art Club debut!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
-  },
-  {
-    "name": "Nutcracker Infinity Opening Celebration",
-    "externalId": "6aff17eb2e81934defd68a93-art-club",
-    "type": "event",
-    "startDate": 1795906800000,
-    "endDate": 1795917600000,
-    "showDate": 1795240800000,
-    "location": "art-club",
-    "description": "Join us as Art Club rings in the holidays with drinks, decorations, and dazzling ballet of our Nutcracker Infinity exhibit in Art Club's Infinity Room!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6aff17bd861a9477e1636823_web%20use%20banner.jpg"
-  },
-  {
-    "name": "Nutcracker Infinity Opening Celebration",
-    "externalId": "6aff17eb2e81934defd68a93-tenant-art-club-store",
-    "type": "event",
-    "startDate": 1795906800000,
-    "endDate": 1795917600000,
-    "showDate": 1795240800000,
-    "location": "tenant-art-club-store",
-    "description": "Join us as Art Club rings in the holidays with drinks, decorations, and dazzling ballet of our Nutcracker Infinity exhibit in Art Club's Infinity Room!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6aff17bd861a9477e1636823_web%20use%20banner.jpg"
-  },
-  {
-    "name": "Karaoke Night: Saturday Mic Fever",
-    "externalId": "682e5f15eeeb18d6094bde5d",
-    "type": "event",
-    "startDate": 1795914000000,
-    "endDate": 1795924800000,
-    "showDate": 1795240800000,
-    "location": "the-docks",
-    "description": "Sing your heart out at a special Saturday night edition of Karaoke Night on the Docks!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/683766e324e89ebd1cbba0c0_20250528_SNF_WEBSITE%20(edit).webp"
-  },
-  {
-    "name": "BEAT: Belew/Vai/Levin/Bozzio Performing the Music of KING CRIMSON",
-    "externalId": "6a7d72152b6e2ebe30eb6474",
-    "type": "event",
-    "startDate": 1795917600000,
-    "endDate": 1795931999999,
-    "showDate": 1795240800000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a7d71f4a7641faa996dae92_e58a2592-728f-4741-be53-6a7a6d97b461_TABLET_LANDSCAPE_LARGE_16_9.webp"
-  },
-  {
-    "name": "Queen Tribute Band Rooftop Concert",
-    "externalId": "68ed7b10850fc92ad1a342b8",
-    "type": "event",
-    "startDate": 1795917600000,
-    "endDate": 1795924800000,
-    "showDate": 1795240800000,
-    "location": "outpost",
-    "description": "Queen Legacy, the amazing Queen tribute band, takes the stage at Outpost, our rooftop pavilion, for a memorable performance on March 6th!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67b8fa1b619193506fe9b0a4_Queen%201_reduced.jpg"
-  },
-  {
     "name": "Eden Church Houston: Sunday Service",
     "externalId": "67ad0cca3430a3bc450b472e",
     "type": "event",
@@ -215,5 +150,16 @@
     "location": "art-club",
     "description": "GULP! welcomes D.Dan, the Berlin-based techno artist working at the the intersection of raw grooves, slippery psychedelia, and mutant-machine paranoia.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a28255dd950c744697c4af2_Club-67_web.jpg"
+  },
+  {
+    "name": "Rice Philharmonics Christmas Concert",
+    "externalId": "690ccb4837ccbc2fc81578cb",
+    "type": "event",
+    "startDate": 1796590800000,
+    "endDate": 1796593500000,
+    "showDate": 1795932000000,
+    "location": "z-atrium",
+    "description": "Come see the Rice Philharmonics give an unforgettable afternoon performance filled with beautiful harmonies and amazing vocals. The Rice Philharmonics are Rice's premier acapella group, singing pop and R&B hits all without instruments.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b08486262971ea00eb9d40e_Rice%20Phils.jpg"
   }
 ]
