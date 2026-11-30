@@ -64,17 +64,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ae21de5396adbf818dd6ea2_Club-109%20-%20edit.jpg"
   },
   {
-    "name": "DJ Night — Ash Lauryn",
-    "externalId": "6acfef6974ca57fa6df7eb16",
-    "type": "event",
-    "startDate": 1796443200000,
-    "endDate": 1796461200000,
-    "showDate": 1795759200000,
-    "location": "art-club",
-    "description": "House and techno DJ, curator, and cultural voice Ash Lauryn steps up to the decks at Art Club.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a185c81acea3cfe4d299f27_Club-82_web.jpg"
-  },
-  {
     "name": "Revival Free Pilates Class",
     "externalId": "68d8324581d25ea45123dc1f",
     "type": "event",
@@ -117,6 +106,17 @@
     "location": "art-club",
     "description": "GULP! welcomes D.Dan, the Berlin-based techno artist working at the the intersection of raw grooves, slippery psychedelia, and mutant-machine paranoia.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a28255dd950c744697c4af2_Club-67_web.jpg"
+  },
+  {
+    "name": "Eden Church Houston: Sunday Service",
+    "externalId": "67ad0cca3430a3bc450b472e",
+    "type": "event",
+    "startDate": 1796567400000,
+    "endDate": 1796581800000,
+    "showDate": 1795932000000,
+    "location": "z-atrium",
+    "description": "Join Eden Church for service every Sunday!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
   },
   {
     "name": "Rice Philharmonics Christmas Concert",
