@@ -128,5 +128,16 @@
     "location": "z-atrium",
     "description": "Come see the Rice Philharmonics give an unforgettable afternoon performance filled with beautiful harmonies and amazing vocals. The Rice Philharmonics are Rice's premier acapella group, singing pop and R&B hits all without instruments.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b08486262971ea00eb9d40e_Rice%20Phils.jpg"
+  },
+  {
+    "name": "A Victorian Christmas with the Kingwood Park Madrigal Singers",
+    "externalId": "6af4dffba719043f443b9305",
+    "type": "event",
+    "startDate": 1796772600000,
+    "endDate": 1796778000000,
+    "showDate": 1796104800000,
+    "location": "lawn",
+    "description": "Join us for a performance by the Kingwood Park Madrigal Singers, an elite group of high school students who love to share their passion for music with the community.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/691771aba102369db41b3c4c_thumbnail_1000009704.webp"
   }
 ]
