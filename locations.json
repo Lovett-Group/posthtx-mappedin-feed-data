@@ -1678,37 +1678,23 @@
     "operationHours": [
       {
         "@type": "OpeningHoursSpecification",
-        "opens": "11:00",
+        "opens": "08:00",
         "closes": "21:00",
         "dayOfWeek": [
           "Monday",
           "Tuesday",
-          "Wednesday"
+          "Wednesday",
+          "Sunday"
         ]
       },
       {
         "@type": "OpeningHoursSpecification",
-        "opens": "11:00",
+        "opens": "08:00",
         "closes": "22:00",
         "dayOfWeek": [
           "Thursday",
-          "Friday"
-        ]
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "opens": "09:00",
-        "closes": "22:00",
-        "dayOfWeek": [
+          "Friday",
           "Saturday"
-        ]
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "opens": "09:00",
-        "closes": "21:00",
-        "dayOfWeek": [
-          "Sunday"
         ]
       }
     ]
@@ -2292,7 +2278,7 @@
       "eat-healthy-energy",
       "eat-sweet-treats"
     ],
-    "description": "We designed pistachio's to be more than a coffee shop—it's a destination for a moment of quiet indulgence. We are dedicated to the craft of coffee, from meticulously sourced beans to the final, perfect pour. It is our pleasure to provide a sophisticated space for our community to connect and recharge.",
+    "description": "Pistachio’s is a Houston born specialty coffee and matcha destination, where creativity meets craftsmanship. Known for our signature pistachio creations, handcrafted lattes, premium matcha, and indulgent sweets, every sip is designed to be an experience of its own. From our iconic Pistachio Latte to our vibrant fruit-infused matcha and signature cold foams, we bring extraordinary flavors to your everyday moments. If you’re in pursuit of the perfect cup of coffee or matcha, Pistachio’s promises to be your little caffeinated dreamland.",
     "detailsUrl": "https://www.posthtx.com/tenants/pistachios-coffee?utm_source=mappedin&utm_medium=map&utm_campaign=directory",
     "logoKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6afb729578e4c4e902b4a90e_PistachioLogo-1920w.webp",
     "headerImage": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69827895fa7eae5957357d83_P00001_web2000w.webp",
@@ -2317,23 +2303,16 @@
     "operationHours": [
       {
         "@type": "OpeningHoursSpecification",
-        "opens": "11:00",
+        "opens": "08:00",
         "closes": "21:00",
         "dayOfWeek": [
           "Monday",
           "Tuesday",
           "Wednesday",
-          "Sunday"
-        ]
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "opens": "11:00",
-        "closes": "22:00",
-        "dayOfWeek": [
           "Thursday",
           "Friday",
-          "Saturday"
+          "Saturday",
+          "Sunday"
         ]
       }
     ]
@@ -2743,30 +2722,23 @@
     "operationHours": [
       {
         "@type": "OpeningHoursSpecification",
-        "opens": "11:00",
+        "opens": "08:00",
         "closes": "21:00",
         "dayOfWeek": [
           "Monday",
           "Tuesday",
           "Wednesday",
-          "Thursday"
+          "Sunday"
         ]
       },
       {
         "@type": "OpeningHoursSpecification",
-        "opens": "09:00",
+        "opens": "08:00",
         "closes": "22:00",
         "dayOfWeek": [
+          "Thursday",
           "Friday",
           "Saturday"
-        ]
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "opens": "09:00",
-        "closes": "21:00",
-        "dayOfWeek": [
-          "Sunday"
         ]
       }
     ]

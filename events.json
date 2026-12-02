@@ -1,26 +1,5 @@
 [
   {
-    "name": "Trivia Tuesday: How well do you know December?",
-    "externalId": "6b07430b2d6f09a828bd359f",
-    "type": "event",
-    "startDate": 1796169600000,
-    "endDate": 1796176800000,
-    "showDate": 1795500000000,
-    "location": "post-market",
-    "description": "Join us every Tuesday evening at POST Market for Trivia Tuesdays. Test your knowledge across a wide range of topics, from pop culture and movies to history and sports.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66c8a8f367c7e7fef3b5f6de_1.Trivia%20Night%20-%20Web.webp"
-  },
-  {
-    "name": "93Q Star Party",
-    "externalId": "6adababfa30e01009fd97cfa",
-    "type": "event",
-    "startDate": 1796175000000,
-    "endDate": 1796191199999,
-    "showDate": 1795500000000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6adaba37dc63e99a471fc626_93Q%20Star%20Party.jpg"
-  },
-  {
     "name": "Free Zumba Class - Thursday",
     "externalId": "66abe0a90447f50739207bf0",
     "type": "event",
@@ -130,6 +109,17 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b08486262971ea00eb9d40e_Rice%20Phils.jpg"
   },
   {
+    "name": "Snowy Santa Sundays",
+    "externalId": "66abe0a90447f50739208014",
+    "type": "event",
+    "startDate": 1796598000000,
+    "endDate": 1796608800000,
+    "showDate": 1795932000000,
+    "location": "skylawn",
+    "description": "Ho Ho Ho! Visit Santa on Skylawn every Sunday between Thanksgiving and Christmas! 🎅",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b0773c8ef2f283f8f349494_Santa.jpg"
+  },
+  {
     "name": "A Victorian Christmas with the Kingwood Park Madrigal Singers",
     "externalId": "6af4dffba719043f443b9305",
     "type": "event",
@@ -139,5 +129,27 @@
     "location": "lawn",
     "description": "Join us for a performance by the Kingwood Park Madrigal Singers, an elite group of high school students who love to share their passion for music with the community.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/691771aba102369db41b3c4c_thumbnail_1000009704.webp"
+  },
+  {
+    "name": "Telemundo Night at Winter Wonderlawn",
+    "externalId": "6b0dc01369ae739f654c84a1",
+    "type": "event",
+    "startDate": 1796857200000,
+    "endDate": 1796871600000,
+    "showDate": 1796191200000,
+    "location": "skylawn",
+    "description": "Join us for Telemundo Night at POST Houston's Winter Wonderlawn!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6aea3919fb577aeaeec922cf_web%20use%20banner.jpg"
+  },
+  {
+    "name": "Free Spanish Yoga Class",
+    "externalId": "6b07ae4582ef7f4138b3c16d",
+    "type": "event",
+    "startDate": 1796864400000,
+    "endDate": 1796868000000,
+    "showDate": 1796191200000,
+    "location": "o-atrium-level-2",
+    "description": "All levels free yoga IN SPANISH.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/670060b50e71b2e308266ad6_processed-B9516666-F10C-402B-8176-E4E92E3F2176.webp"
   }
 ]
