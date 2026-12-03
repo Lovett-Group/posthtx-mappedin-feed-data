@@ -116,8 +116,8 @@
     "endDate": 1796608800000,
     "showDate": 1795932000000,
     "location": "skylawn",
-    "description": "Ho Ho Ho! Visit Santa on Skylawn every Sunday between Thanksgiving and Christmas! 🎅",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b0773c8ef2f283f8f349494_Santa.jpg"
+    "description": "Ho Ho Ho! Visit Santa on Skylawn every Sunday until Christmas! 🎅",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b104615d572fa8305da6316_Snow%20Baby.jpg"
   },
   {
     "name": "A Victorian Christmas with the Kingwood Park Madrigal Singers",
@@ -151,5 +151,26 @@
     "location": "o-atrium-level-2",
     "description": "All levels free yoga IN SPANISH.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/670060b50e71b2e308266ad6_processed-B9516666-F10C-402B-8176-E4E92E3F2176.webp"
+  },
+  {
+    "name": "Line Dance Night",
+    "externalId": "66abe0a90447f50739207fa2",
+    "type": "event",
+    "startDate": 1796950800000,
+    "endDate": 1796954400000,
+    "showDate": 1796277600000,
+    "location": "x-atrium",
+    "description": "Line Dance Night",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f50739208411_20230613_POST_LineDance-19-Small_kb.webp"
+  },
+  {
+    "name": "TYLA - THE A*POP WORLD TOUR",
+    "externalId": "6a6ffb43b488a89f125675c8",
+    "type": "event",
+    "startDate": 1796954400000,
+    "endDate": 1796968799999,
+    "showDate": 1796277600000,
+    "location": "713-music-hall",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a6ffb2eae44b1158624d11f_54b84d4b-3681-4bcb-b6bf-6c31ad4ab08f_TABLET_LANDSCAPE_LARGE_16_9.webp"
   }
 ]
