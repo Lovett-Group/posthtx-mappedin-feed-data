@@ -1,26 +1,5 @@
 [
   {
-    "name": "Free Zumba Class - Thursday",
-    "externalId": "66abe0a90447f50739207bf0",
-    "type": "event",
-    "startDate": 1796344200000,
-    "endDate": 1796347800000,
-    "showDate": 1795672800000,
-    "location": "x-atrium",
-    "description": "POST is hosting Free Zumba Classes every 1st Thursday! Zumba is a fun class that involves cardio and Latin dance.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f507392082f3_297A6045-%20Small.jpg"
-  },
-  {
-    "name": "Naughty or Nice Tour",
-    "externalId": "6acef5086d7068a6434a48b0",
-    "type": "event",
-    "startDate": 1796349600000,
-    "endDate": 1796363999999,
-    "showDate": 1795672800000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6acef4ee34f1db9221d8c1f9_Naughty%20or%20Nice%20Tour.webp"
-  },
-  {
     "name": "LGBTQ+ Chamber of Commerce: First Friday Meet & Eat",
     "externalId": "6aff3ff3e4bfce3ffa4b4714",
     "type": "event",
@@ -172,5 +151,37 @@
     "showDate": 1796277600000,
     "location": "713-music-hall",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a6ffb2eae44b1158624d11f_54b84d4b-3681-4bcb-b6bf-6c31ad4ab08f_TABLET_LANDSCAPE_LARGE_16_9.webp"
+  },
+  {
+    "name": "Movie Night on the Lawn: Christmas Vacation",
+    "externalId": "68bb58afac5ce0fbbbc23aa2",
+    "type": "event",
+    "startDate": 1797037200000,
+    "endDate": 1797044400000,
+    "showDate": 1796364000000,
+    "location": "lawn",
+    "description": "Come by POST for Movie Night on the Lawn! For this edition on our rooftop park, Skylawn, we'll be showing 'Christmas Vacation.'",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68bb58a916c33da3d9ae83b7_xmas%20vacay.webp"
+  },
+  {
+    "name": "Randy Rogers Band: Live in Concert",
+    "externalId": "6a8fa754218a86a1856a9b4a",
+    "type": "event",
+    "startDate": 1797040800000,
+    "endDate": 1797055199999,
+    "showDate": 1796364000000,
+    "location": "713-music-hall",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a8fa72bf7a811e3cbe1d1fa_43c2e7ac-c497-4277-938d-2d3a92447caf_TABLET_LANDSCAPE_LARGE_16_9.webp"
+  },
+  {
+    "name": "DJ Night — DARCO",
+    "externalId": "6aa85beb5a25bd5c105b2ce4",
+    "type": "event",
+    "startDate": 1797048000000,
+    "endDate": 1797066000000,
+    "showDate": 1796364000000,
+    "location": "art-club",
+    "description": "Art Club welcomes DARCO, an artist who has built a reputation for high energy sets and infectious productions that seamlessly blend driving grooves, melodic textures, and underground club influences into a sound that is unmistakably his own.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a8dd326ca8b2d1827fdedff_Club-17_web.jpg"
   }
 ]
