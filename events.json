@@ -17,7 +17,7 @@
     "startDate": 1796487300000,
     "endDate": 1796490000000,
     "showDate": 1795845600000,
-    "location": "skylawn",
+    "location": "x-atrium",
     "description": "We've partnered with Revival Pilates for FREE Mat Pilates!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68d83210a473574751d664b0_Revival%20Pilates.webp"
   },
@@ -28,7 +28,7 @@
     "startDate": 1796491800000,
     "endDate": 1796495400000,
     "showDate": 1795845600000,
-    "location": "skylawn",
+    "location": "x-atrium",
     "description": "We've partnered with Black Swan Yoga to bring Free Yoga Sessions to the rooftop.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f5073920840b_Leonid_Furmansky_OMA_POST_Prelims_%2031-2_small.webp"
   },
@@ -64,6 +64,17 @@
     "location": "z-atrium",
     "description": "Join Eden Church for service every Sunday!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
+  },
+  {
+    "name": "Cozy Christmas Market",
+    "externalId": "6b14a47eb815626e9764c123",
+    "type": "event",
+    "startDate": 1796580000000,
+    "endDate": 1796598000000,
+    "showDate": 1795932000000,
+    "location": "x-atrium",
+    "description": "Holiday Market to celebrate the season",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b14a33d102ceb06a51d74d5_Cozy%20Christmas%20Market_Page_1.jpg"
   },
   {
     "name": "Rice Philharmonics Christmas Concert",
