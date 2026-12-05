@@ -1,16 +1,5 @@
 [
   {
-    "name": "LGBTQ+ Chamber of Commerce: First Friday Meet & Eat",
-    "externalId": "6aff3ff3e4bfce3ffa4b4714",
-    "type": "event",
-    "startDate": 1796407200000,
-    "endDate": 1796412600000,
-    "showDate": 1795759200000,
-    "location": "training-room",
-    "description": "Join us for a Meet & Eat as the LGBTQ+ Chamber of Commerce closes out the year with Chamber Impact Partner POST Houston . The format is simple: grab whatever calls to you, find a seat, and connect with Chamber members and guests over a great meal. It's a choose-your-own-adventure lunch, and there's no wrong answer! Come hungry, explore, and find your new favorite. HERE'S HOW IT WORKS... ✅ Each attendee covers their own meal. ✅ Seating is communal — we'll gather together once everyone has their food. ✅ Registration is requested — this helps us give the restaurant an accurate headcount so they can prepare. ✅ Some venues may add service charges or gratuity for larger groups. WHY ATTEND? ✅ Build new connections over one of Houston's most unique dining experiences. ✅ Support the Chamber's end-of-year community gathering. ✅ Discover something new — POST Market has a little something for everyone. WHAT TO BRING... Business cards (not required!) Appetite and curiosity A friend or colleague! (the more the merrier!) See more details on the Houston LGBTQ+ Chamber of Commerce's website .",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6aff3fde8f1878d2097eceda_1789663018949.jpg"
-  },
-  {
     "name": "DJ Night — Ash Lauryn",
     "externalId": "6ae21e228570584d967d53a5",
     "type": "event",
@@ -183,5 +172,60 @@
     "location": "art-club",
     "description": "Art Club welcomes DARCO, an artist who has built a reputation for high energy sets and infectious productions that seamlessly blend driving grooves, melodic textures, and underground club influences into a sound that is unmistakably his own.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a8dd326ca8b2d1827fdedff_Club-17_web.jpg"
+  },
+  {
+    "name": "Coffee and Cars",
+    "externalId": "6a39498dca443063103bcee4",
+    "type": "event",
+    "startDate": 1797087600000,
+    "endDate": 1797094800000,
+    "showDate": 1796450400000,
+    "location": "parking-east",
+    "description": "Come out and enjoy an amazing display of machines at POST!",
+    "imageKey": "https://uploads-ssl.webflow.com/60754790876509970970cb53/629e7fa03c908d01d15b1f65_DJI_0179-1200w.jpg"
+  },
+  {
+    "name": "Gem Mint Cardshow - Day 1",
+    "externalId": "6afe2343a35bb26ba25224e3",
+    "type": "event",
+    "startDate": 1797094800000,
+    "endDate": 1797123600000,
+    "showDate": 1796450400000,
+    "location": "the-office",
+    "description": "Come join us at the Gem Mint Cardshow for two days filled with all things trading cards and memorabilia!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68ba1bcf29931cb80084f5da_thumbnail__W9A1184.webp"
+  },
+  {
+    "name": "Karaoke Night: Saturday Mic Fever",
+    "externalId": "6b060886603905afe06cc965",
+    "type": "event",
+    "startDate": 1797123600000,
+    "endDate": 1797134400000,
+    "showDate": 1796450400000,
+    "location": "the-docks",
+    "description": "Sing your heart out at a special Saturday night edition of Karaoke Night on the Docks!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/683766e324e89ebd1cbba0c0_20250528_SNF_WEBSITE%20(edit).webp"
+  },
+  {
+    "name": "A Night of R&B and Motown Christmas Classics",
+    "externalId": "6916573b31d0ab192e49d236",
+    "type": "event",
+    "startDate": 1797127200000,
+    "endDate": 1797134400000,
+    "showDate": 1796450400000,
+    "location": "outpost",
+    "description": "Join us at Outpost, our rooftop pavilion, for a special holiday performance by one of Houston's top R&B bands, Cool Breeze. With dynamic vocals and exceptional musicianship, they'll deliver an exceptional holiday classics performance.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69164722b582a9e746168792_Outlook-Image%20prev.webp"
+  },
+  {
+    "name": "DJ Night — Marie Vaunt",
+    "externalId": "6ac6c57dec746353bf63490b",
+    "type": "event",
+    "startDate": 1797134400000,
+    "endDate": 1797152400000,
+    "showDate": 1796450400000,
+    "location": "art-club",
+    "description": "Marie Vaunt joins us at Art Club for a night of techno.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
   }
 ]
