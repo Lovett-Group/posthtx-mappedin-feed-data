@@ -1,49 +1,5 @@
 [
   {
-    "name": "DJ Night — Ash Lauryn",
-    "externalId": "6ae21e228570584d967d53a5",
-    "type": "event",
-    "startDate": 1796443200000,
-    "endDate": 1796461200000,
-    "showDate": 1795759200000,
-    "location": "art-club",
-    "description": "House and techno DJ, curator, and cultural voice Ash Lauryn steps up to the decks at Art Club.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ae21de5396adbf818dd6ea2_Club-109%20-%20edit.jpg"
-  },
-  {
-    "name": "Revival Free Pilates Class",
-    "externalId": "68d8324581d25ea45123dc1f",
-    "type": "event",
-    "startDate": 1796487300000,
-    "endDate": 1796490000000,
-    "showDate": 1795845600000,
-    "location": "x-atrium",
-    "description": "We've partnered with Revival Pilates for FREE Mat Pilates!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68d83210a473574751d664b0_Revival%20Pilates.webp"
-  },
-  {
-    "name": "Black Swan Free Yoga",
-    "externalId": "6908c1a0c9fe31bf0a309bb4",
-    "type": "event",
-    "startDate": 1796491800000,
-    "endDate": 1796495400000,
-    "showDate": 1795845600000,
-    "location": "x-atrium",
-    "description": "We've partnered with Black Swan Yoga to bring Free Yoga Sessions to the rooftop.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f5073920840b_Leonid_Furmansky_OMA_POST_Prelims_%2031-2_small.webp"
-  },
-  {
-    "name": "Spring Woods High School Choir Holiday Performance",
-    "externalId": "6b084d1340f229e365cab5f1",
-    "type": "event",
-    "startDate": 1796511600000,
-    "endDate": 1796515200000,
-    "showDate": 1795845600000,
-    "location": "skylawn",
-    "description": "Join us for an amazing holiday performance on Skylawn by the Spring Woods High School Choir!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b084b4fc7b7a821bdcf5c0b_Spring%20Woods.png"
-  },
-  {
     "name": "DJ Night — D.Dan",
     "externalId": "6ae21d238be5848ec999e75b",
     "type": "event",
@@ -238,5 +194,48 @@
     "location": "art-club",
     "description": "Marie Vaunt joins us at Art Club for a night of techno.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
+  },
+  {
+    "name": "Gem Mint Cardshow - Day 2",
+    "externalId": "6aff2258fe3303bec31b6dff",
+    "type": "event",
+    "startDate": 1797177600000,
+    "endDate": 1797206400000,
+    "showDate": 1796536800000,
+    "location": "the-office",
+    "description": "Come join us at the Gem Mint Cardshow for two days filled with all things trading cards and memorabilia!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68ba1bcf29931cb80084f5da_thumbnail__W9A1184.webp"
+  },
+  {
+    "name": "The Snowflake Market - A Christmas Snack Market",
+    "externalId": "6ac7c8647117f6ba6a56c77e",
+    "type": "event",
+    "startDate": 1797179400000,
+    "endDate": 1797204600000,
+    "showDate": 1796536800000,
+    "location": "x-atrium",
+    "description": "Visit The Snowflake Market, a curated Christmas snack market and holiday shopping experience featuring local artisans, boutiques, bakers, makers, and small businesses from across Houston.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac7d04fa1251954c34d88d7_snowflake-market-1200x800.jpg"
+  },
+  {
+    "name": "Snowy Santa Sundays",
+    "externalId": "6b1042b77360caa2c6347f99",
+    "type": "event",
+    "startDate": 1797202800000,
+    "endDate": 1797213600000,
+    "showDate": 1796536800000,
+    "location": "skylawn",
+    "description": "Ho Ho Ho! Visit Santa on Skylawn every Sunday until Christmas! 🎅",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b104615d572fa8305da6316_Snow%20Baby.jpg"
+  },
+  {
+    "name": "David Bisbal - Tour Eternos 2026",
+    "externalId": "6a2a7aeca279a3e874d4264c",
+    "type": "event",
+    "startDate": 1797213600000,
+    "endDate": 1797227999999,
+    "showDate": 1796536800000,
+    "location": "713-music-hall",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a2a7ad8bf2797708e07644b_65a47f8e-6696-4003-a33c-179363c8c1d1_TABLET_LANDSCAPE_LARGE_16_9.webp"
   }
 ]
