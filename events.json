@@ -1,60 +1,5 @@
 [
   {
-    "name": "DJ Night — D.Dan",
-    "externalId": "6ae21d238be5848ec999e75b",
-    "type": "event",
-    "startDate": 1796529600000,
-    "endDate": 1796547600000,
-    "showDate": 1795845600000,
-    "location": "art-club",
-    "description": "GULP! welcomes D.Dan, the Berlin-based techno artist working at the the intersection of raw grooves, slippery psychedelia, and mutant-machine paranoia.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a28255dd950c744697c4af2_Club-67_web.jpg"
-  },
-  {
-    "name": "Eden Church Houston: Sunday Service",
-    "externalId": "67ad0cca3430a3bc450b472e",
-    "type": "event",
-    "startDate": 1796567400000,
-    "endDate": 1796581800000,
-    "showDate": 1795932000000,
-    "location": "z-atrium",
-    "description": "Join Eden Church for service every Sunday!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
-  },
-  {
-    "name": "Cozy Christmas Market",
-    "externalId": "6b14a47eb815626e9764c123",
-    "type": "event",
-    "startDate": 1796580000000,
-    "endDate": 1796598000000,
-    "showDate": 1795932000000,
-    "location": "x-atrium",
-    "description": "Holiday Market to celebrate the season",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b14a33d102ceb06a51d74d5_Cozy%20Christmas%20Market_Page_1.jpg"
-  },
-  {
-    "name": "Rice Philharmonics Christmas Concert",
-    "externalId": "690ccb4837ccbc2fc81578cb",
-    "type": "event",
-    "startDate": 1796590800000,
-    "endDate": 1796593500000,
-    "showDate": 1795932000000,
-    "location": "z-atrium",
-    "description": "Come see the Rice Philharmonics give an unforgettable afternoon performance filled with beautiful harmonies and amazing vocals. The Rice Philharmonics are Rice's premier acapella group, singing pop and R&B hits all without instruments.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b08486262971ea00eb9d40e_Rice%20Phils.jpg"
-  },
-  {
-    "name": "Snowy Santa Sundays",
-    "externalId": "66abe0a90447f50739208014",
-    "type": "event",
-    "startDate": 1796598000000,
-    "endDate": 1796608800000,
-    "showDate": 1795932000000,
-    "location": "skylawn",
-    "description": "Ho Ho Ho! Visit Santa on Skylawn every Sunday until Christmas! 🎅",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b104615d572fa8305da6316_Snow%20Baby.jpg"
-  },
-  {
     "name": "A Victorian Christmas with the Kingwood Park Madrigal Singers",
     "externalId": "6af4dffba719043f443b9305",
     "type": "event",
@@ -237,5 +182,16 @@
     "showDate": 1796536800000,
     "location": "713-music-hall",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a2a7ad8bf2797708e07644b_65a47f8e-6696-4003-a33c-179363c8c1d1_TABLET_LANDSCAPE_LARGE_16_9.webp"
+  },
+  {
+    "name": "Holiday Matcha Workshop | Pistachio's x Oora Matcha",
+    "externalId": "6b0712f51ff724d4911c6054",
+    "type": "event",
+    "startDate": 1797296400000,
+    "endDate": 1797303600000,
+    "showDate": 1796623200000,
+    "location": "z-atrium",
+    "description": "Join Pistachio's Coffee and Oora Matcha for special holiday-themed class dedicated to the art of authentic ceremonial matcha.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a4bdf77c85e207f5bf783e1_P00022_web2000w.jpg"
   }
 ]
