@@ -11,6 +11,17 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/691771aba102369db41b3c4c_thumbnail_1000009704.webp"
   },
   {
+    "name": "Trivia Tuesday: Holiday Traditions Around The World",
+    "externalId": "6b16ba3fb5b7a1734ba236d2",
+    "type": "event",
+    "startDate": 1796774400000,
+    "endDate": 1796781600000,
+    "showDate": 1796104800000,
+    "location": "post-market",
+    "description": "Join us every Tuesday evening at POST Market for Trivia Tuesdays. Test your knowledge across a wide range of topics, from pop culture and movies to history and sports.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66c8a8f367c7e7fef3b5f6de_1.Trivia%20Night%20-%20Web.webp"
+  },
+  {
     "name": "Telemundo Night at Winter Wonderlawn",
     "externalId": "6b0dc01369ae739f654c84a1",
     "type": "event",
@@ -141,6 +152,17 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
   },
   {
+    "name": "Eden Church Houston: Sunday Service",
+    "externalId": "67ad0cca3430a3bc450b472e",
+    "type": "event",
+    "startDate": 1797172200000,
+    "endDate": 1797186600000,
+    "showDate": 1796536800000,
+    "location": "z-atrium",
+    "description": "Join Eden Church for service every Sunday!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
+  },
+  {
     "name": "Gem Mint Cardshow - Day 2",
     "externalId": "6aff2258fe3303bec31b6dff",
     "type": "event",
@@ -193,5 +215,16 @@
     "location": "z-atrium",
     "description": "Join Pistachio's Coffee and Oora Matcha for special holiday-themed class dedicated to the art of authentic ceremonial matcha.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a4bdf77c85e207f5bf783e1_P00022_web2000w.jpg"
+  },
+  {
+    "name": "Free Zumba Class - Tuesday",
+    "externalId": "66abe0a90447f50739207dfe",
+    "type": "event",
+    "startDate": 1797381000000,
+    "endDate": 1797384600000,
+    "showDate": 1796709600000,
+    "location": "x-atrium",
+    "description": "POST is hosting Free Zumba Classes every 3rd Tuesday of the month!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a425e77a8442a599feb8cee_Zumba.jpg"
   }
 ]
