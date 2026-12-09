@@ -1,27 +1,5 @@
 [
   {
-    "name": "A Victorian Christmas with the Kingwood Park Madrigal Singers",
-    "externalId": "6af4dffba719043f443b9305",
-    "type": "event",
-    "startDate": 1796772600000,
-    "endDate": 1796778000000,
-    "showDate": 1796104800000,
-    "location": "lawn",
-    "description": "Join us for a performance by the Kingwood Park Madrigal Singers, an elite group of high school students who love to share their passion for music with the community.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/691771aba102369db41b3c4c_thumbnail_1000009704.webp"
-  },
-  {
-    "name": "Trivia Tuesday: Holiday Traditions Around The World",
-    "externalId": "6b16ba3fb5b7a1734ba236d2",
-    "type": "event",
-    "startDate": 1796774400000,
-    "endDate": 1796781600000,
-    "showDate": 1796104800000,
-    "location": "post-market",
-    "description": "Join us every Tuesday evening at POST Market for Trivia Tuesdays. Test your knowledge across a wide range of topics, from pop culture and movies to history and sports.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66c8a8f367c7e7fef3b5f6de_1.Trivia%20Night%20-%20Web.webp"
-  },
-  {
     "name": "Telemundo Night at Winter Wonderlawn",
     "externalId": "6b0dc01369ae739f654c84a1",
     "type": "event",
@@ -225,5 +203,16 @@
     "location": "x-atrium",
     "description": "POST is hosting Free Zumba Classes every 3rd Tuesday of the month!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a425e77a8442a599feb8cee_Zumba.jpg"
+  },
+  {
+    "name": "Yoga in Art Club - Winter Solstice Flow: Not If, But When",
+    "externalId": "6b04b05057fbcc32f98533b0",
+    "type": "event",
+    "startDate": 1797474600000,
+    "endDate": 1797478200000,
+    "showDate": 1796796000000,
+    "location": "art-club",
+    "description": "Join us at Art Club for a special Winter Solstice Flow inspired by Rudyard Kipling's poem \"If.\"",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b04afd6d1c5065514b2dca0_web%20use.jpg"
   }
 ]
