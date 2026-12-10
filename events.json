@@ -1,26 +1,5 @@
 [
   {
-    "name": "Telemundo Night at Winter Wonderlawn",
-    "externalId": "6b0dc01369ae739f654c84a1",
-    "type": "event",
-    "startDate": 1796857200000,
-    "endDate": 1796871600000,
-    "showDate": 1796191200000,
-    "location": "skylawn",
-    "description": "Join us for Telemundo Night at POST Houston's Winter Wonderlawn!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6aea3919fb577aeaeec922cf_web%20use%20banner.jpg"
-  },
-  {
-    "name": "Free Spanish Yoga Class",
-    "externalId": "6b07ae4582ef7f4138b3c16d",
-    "type": "event",
-    "startDate": 1796864400000,
-    "endDate": 1796868000000,
-    "showDate": 1796191200000,
-    "description": "All levels free yoga IN SPANISH.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/670060b50e71b2e308266ad6_processed-B9516666-F10C-402B-8176-E4E92E3F2176.webp"
-  },
-  {
     "name": "Line Dance Night",
     "externalId": "66abe0a90447f50739207fa2",
     "type": "event",
@@ -214,5 +193,27 @@
     "location": "art-club",
     "description": "Join us at Art Club for a special Winter Solstice Flow inspired by Rudyard Kipling's poem \"If.\"",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b04afd6d1c5065514b2dca0_web%20use.jpg"
+  },
+  {
+    "name": "Holiday Edition: Unwind & Stretch with BendiCarmen",
+    "externalId": "6aecd964609b9de2437e8e9d",
+    "type": "event",
+    "startDate": 1797552900000,
+    "endDate": 1797557400000,
+    "showDate": 1796882400000,
+    "location": "lawn",
+    "description": "Join Unbinded Stretch for an evening of unwinding with the community — a stretch and mobility session on the rooftop of POST, where Houston’s skyline meets restorative movement.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a96de6d5eba841b53673ce6_stretch.webp"
+  },
+  {
+    "name": "Jazz Jam on the Docks",
+    "externalId": "6a9102e3e676bcd72819f767",
+    "type": "event",
+    "startDate": 1797555600000,
+    "endDate": 1797562800000,
+    "showDate": 1796882400000,
+    "location": "the-docks",
+    "description": "Jazz Jam on the Docks for our Spring Concert Series with Madison Arts Inc & More!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a0f371747145123c60247e9_web%20banner%201.jpg"
   }
 ]
