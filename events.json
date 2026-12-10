@@ -1,5 +1,38 @@
 [
   {
+    "name": "El Tiempo Free Parking",
+    "externalId": "69a8735cb172432569542fa1",
+    "type": "event",
+    "startDate": 1772388060000,
+    "endDate": 1894514340000,
+    "showDate": 1771740000000,
+    "location": "el-tiempo-cantina",
+    "description": "2 hours free parking with a $20+ El Tiempo purchase. Get validation at the restaurant.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b1ad852e611feb860984d1b_el-tiempo-free-parking.jpg"
+  },
+  {
+    "name": "POST Food Hall Gift Card",
+    "externalId": "6b1717a76b31ebc83505b8a1",
+    "type": "event",
+    "startDate": 1796623200000,
+    "endDate": 1803880740000,
+    "showDate": 1796018400000,
+    "location": "post-market",
+    "description": "Buy POST Market food hall gift cards (online or in person) and get a $20 bonus card for every $100, up to $60. Bonus cards are emailed to you. Through 2/28/2027.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b1ad839320385e927537f1e_Kiosk%20gift%20card%20cover%20%E2%80%93%201536%C3%971024.png"
+  },
+  {
+    "name": "POST Market Happy Hour",
+    "externalId": "6b19bad1fa094183feb53fde",
+    "type": "event",
+    "startDate": 1796796000000,
+    "endDate": 1894514340000,
+    "showDate": 1796191200000,
+    "location": "post-market",
+    "description": "Tasty drinks and good vibes at 2 bars. Mon–Fri 3–6 PM",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
+  },
+  {
     "name": "Line Dance Night",
     "externalId": "66abe0a90447f50739207fa2",
     "type": "event",
@@ -171,6 +204,17 @@
     "location": "z-atrium",
     "description": "Join Pistachio's Coffee and Oora Matcha for special holiday-themed class dedicated to the art of authentic ceremonial matcha.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a4bdf77c85e207f5bf783e1_P00022_web2000w.jpg"
+  },
+  {
+    "name": "Trivia Tuesday: Holiday Shopping Madness",
+    "externalId": "6b1ab08236235fcb9ca5f313",
+    "type": "event",
+    "startDate": 1797379200000,
+    "endDate": 1797386400000,
+    "showDate": 1796709600000,
+    "location": "post-market",
+    "description": "Join us every Tuesday evening at POST Market for Trivia Tuesdays. Test your knowledge across a wide range of topics, from pop culture and movies to history and sports.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66c8a8f367c7e7fef3b5f6de_1.Trivia%20Night%20-%20Web.webp"
   },
   {
     "name": "Free Zumba Class - Tuesday",
