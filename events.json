@@ -33,27 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "Line Dance Night",
-    "externalId": "66abe0a90447f50739207fa2",
-    "type": "event",
-    "startDate": 1796950800000,
-    "endDate": 1796954400000,
-    "showDate": 1796277600000,
-    "location": "x-atrium",
-    "description": "Line Dance Night",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f50739208411_20230613_POST_LineDance-19-Small_kb.webp"
-  },
-  {
-    "name": "TYLA - THE A*POP WORLD TOUR",
-    "externalId": "6a6ffb43b488a89f125675c8",
-    "type": "event",
-    "startDate": 1796954400000,
-    "endDate": 1796968799999,
-    "showDate": 1796277600000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a6ffb2eae44b1158624d11f_54b84d4b-3681-4bcb-b6bf-6c31ad4ab08f_TABLET_LANDSCAPE_LARGE_16_9.webp"
-  },
-  {
     "name": "Carver HS Orchestra Winter Concert",
     "externalId": "6b1b54df8c34e0bbdb8981bd",
     "type": "event",
@@ -270,5 +249,26 @@
     "location": "the-docks",
     "description": "Jazz Jam on the Docks for our Spring Concert Series with Madison Arts Inc & More!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a0f371747145123c60247e9_web%20banner%201.jpg"
+  },
+  {
+    "name": "Blue October: The Foiled 20th Anniversary World Tour",
+    "externalId": "69dd958a9b1f898195274f91",
+    "type": "event",
+    "startDate": 1797645600000,
+    "endDate": 1797659999999,
+    "showDate": 1796968800000,
+    "location": "713-music-hall",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69dd9583f9cbca5f9dd6d3c5_onltikajx2d9qpgroi6k.jpg"
+  },
+  {
+    "name": "DJ Night — AC Slater",
+    "externalId": "6ac817de95c5db28f98f1e46",
+    "type": "event",
+    "startDate": 1797652800000,
+    "endDate": 1797670800000,
+    "showDate": 1796968800000,
+    "location": "art-club",
+    "description": "AC Slater makes his Art Club debut.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
   }
 ]
