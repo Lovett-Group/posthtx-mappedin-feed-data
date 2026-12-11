@@ -54,6 +54,17 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a6ffb2eae44b1158624d11f_54b84d4b-3681-4bcb-b6bf-6c31ad4ab08f_TABLET_LANDSCAPE_LARGE_16_9.webp"
   },
   {
+    "name": "Carver HS Orchestra Winter Concert",
+    "externalId": "6b1b54df8c34e0bbdb8981bd",
+    "type": "event",
+    "startDate": 1797035400000,
+    "endDate": 1797042600000,
+    "showDate": 1796364000000,
+    "location": "z-atrium-level-2",
+    "description": "Join POST in our Z Atrium for a powerful performance by the Carver Magnet High School Orchestra, led by Gariella Garces!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6917552e88c2b318c7cb9194_web%20use.webp"
+  },
+  {
     "name": "Movie Night on the Lawn: Christmas Vacation",
     "externalId": "68bb58afac5ce0fbbbc23aa2",
     "type": "event",
