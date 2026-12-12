@@ -33,38 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "Carver HS Orchestra Winter Concert",
-    "externalId": "6b1b54df8c34e0bbdb8981bd",
-    "type": "event",
-    "startDate": 1797035400000,
-    "endDate": 1797042600000,
-    "showDate": 1796364000000,
-    "location": "z-atrium-level-2",
-    "description": "Join POST in our Z Atrium for a powerful performance by the Carver Magnet High School Orchestra, led by Gariella Garces!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6917552e88c2b318c7cb9194_web%20use.webp"
-  },
-  {
-    "name": "Movie Night on the Lawn: Christmas Vacation",
-    "externalId": "68bb58afac5ce0fbbbc23aa2",
-    "type": "event",
-    "startDate": 1797037200000,
-    "endDate": 1797044400000,
-    "showDate": 1796364000000,
-    "location": "lawn",
-    "description": "Come by POST for Movie Night on the Lawn! For this edition on our rooftop park, Skylawn, we'll be showing 'Christmas Vacation.'",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68bb58a916c33da3d9ae83b7_xmas%20vacay.webp"
-  },
-  {
-    "name": "Randy Rogers Band: Live in Concert",
-    "externalId": "6a8fa754218a86a1856a9b4a",
-    "type": "event",
-    "startDate": 1797040800000,
-    "endDate": 1797055199999,
-    "showDate": 1796364000000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a8fa72bf7a811e3cbe1d1fa_43c2e7ac-c497-4277-938d-2d3a92447caf_TABLET_LANDSCAPE_LARGE_16_9.webp"
-  },
-  {
     "name": "DJ Night — DARCO",
     "externalId": "6aa85beb5a25bd5c105b2ce4",
     "type": "event",
@@ -270,5 +238,48 @@
     "location": "art-club",
     "description": "AC Slater makes his Art Club debut.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
+  },
+  {
+    "name": "BARC Adoption Day: Home for the Holidays",
+    "externalId": "69b67433d3505af04aae2427",
+    "type": "event",
+    "startDate": 1797699600000,
+    "endDate": 1797714000000,
+    "showDate": 1797055200000,
+    "location": "x-atrium",
+    "description": "Come visit BARC Animal Shelter & Adoptions for an adorable adoption event in our X Atrium!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68388883a4ed16c6ff7c043d_barc-adoption-day%20(1).webp"
+  },
+  {
+    "name": "Monster Meadow Art Mart",
+    "externalId": "6b16d7a2821a72b59fa88d97",
+    "type": "event",
+    "startDate": 1797703200000,
+    "endDate": 1797811200000,
+    "showDate": 1797055200000,
+    "location": "the-office",
+    "description": "Monster Meadow Art Mart is a free-to-attend curated art market featuring local illustrators, designers, crafters, and treat makers!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b16d6bdb25bf3618a5a3c54_banner.jpg"
+  },
+  {
+    "name": "Frank Sinatra Tribute Band Rooftop Concert",
+    "externalId": "6a7a2de6f524d66f8e4df76e",
+    "type": "event",
+    "startDate": 1797732000000,
+    "endDate": 1797739200000,
+    "showDate": 1797055200000,
+    "location": "outpost",
+    "description": "Enjoy a spectacular performance of 'The Classic Gentleman,' a Frank Sinatra tribute by Rickey Davis. Set against the breathtaking backdrop of Houston's skyline, our rooftop pavilion, Outpost, offers the perfect setting for this unforgettable experience.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a7a2d77bbe50531923d7323_web%20use.jpg"
+  },
+  {
+    "name": "Blue October: The Foiled 20th Anniversary World Tour",
+    "externalId": "69dd9604c4eaebcba38f78f7",
+    "type": "event",
+    "startDate": 1797732000000,
+    "endDate": 1797746399999,
+    "showDate": 1797055200000,
+    "location": "713-music-hall",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69dd9583f9cbca5f9dd6d3c5_onltikajx2d9qpgroi6k.jpg"
   }
 ]
