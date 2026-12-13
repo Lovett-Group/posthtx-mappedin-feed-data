@@ -33,61 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "DJ Night — DARCO",
-    "externalId": "6aa85beb5a25bd5c105b2ce4",
-    "type": "event",
-    "startDate": 1797048000000,
-    "endDate": 1797066000000,
-    "showDate": 1796364000000,
-    "location": "art-club",
-    "description": "Art Club welcomes DARCO, an artist who has built a reputation for high energy sets and infectious productions that seamlessly blend driving grooves, melodic textures, and underground club influences into a sound that is unmistakably his own.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a8dd326ca8b2d1827fdedff_Club-17_web.jpg"
-  },
-  {
-    "name": "Coffee and Cars",
-    "externalId": "6a39498dca443063103bcee4",
-    "type": "event",
-    "startDate": 1797087600000,
-    "endDate": 1797094800000,
-    "showDate": 1796450400000,
-    "location": "parking-east",
-    "description": "Come out and enjoy an amazing display of machines at POST!",
-    "imageKey": "https://uploads-ssl.webflow.com/60754790876509970970cb53/629e7fa03c908d01d15b1f65_DJI_0179-1200w.jpg"
-  },
-  {
-    "name": "Gem Mint Cardshow - Day 1",
-    "externalId": "6afe2343a35bb26ba25224e3",
-    "type": "event",
-    "startDate": 1797094800000,
-    "endDate": 1797123600000,
-    "showDate": 1796450400000,
-    "location": "the-office",
-    "description": "Come join us at the Gem Mint Cardshow for two days filled with all things trading cards and memorabilia!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68ba1bcf29931cb80084f5da_thumbnail__W9A1184.webp"
-  },
-  {
-    "name": "Karaoke Night: Saturday Mic Fever",
-    "externalId": "6b060886603905afe06cc965",
-    "type": "event",
-    "startDate": 1797123600000,
-    "endDate": 1797134400000,
-    "showDate": 1796450400000,
-    "location": "the-docks",
-    "description": "Sing your heart out at a special Saturday night edition of Karaoke Night on the Docks!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/683766e324e89ebd1cbba0c0_20250528_SNF_WEBSITE%20(edit).webp"
-  },
-  {
-    "name": "A Night of R&B and Motown Christmas Classics",
-    "externalId": "6916573b31d0ab192e49d236",
-    "type": "event",
-    "startDate": 1797127200000,
-    "endDate": 1797134400000,
-    "showDate": 1796450400000,
-    "location": "outpost",
-    "description": "Join us at Outpost, our rooftop pavilion, for a special holiday performance by one of Houston's top R&B bands, Cool Breeze. With dynamic vocals and exceptional musicianship, they'll deliver an exceptional holiday classics performance.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69164722b582a9e746168792_Outlook-Image%20prev.webp"
-  },
-  {
     "name": "DJ Night — Marie Vaunt",
     "externalId": "6ac6c57dec746353bf63490b",
     "type": "event",
@@ -281,5 +226,37 @@
     "showDate": 1797055200000,
     "location": "713-music-hall",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69dd9583f9cbca5f9dd6d3c5_onltikajx2d9qpgroi6k.jpg"
+  },
+  {
+    "name": "Snowy Santa Sundays",
+    "externalId": "6b1042d08d456673c0a068de",
+    "type": "event",
+    "startDate": 1797807600000,
+    "endDate": 1797818400000,
+    "showDate": 1797141600000,
+    "location": "skylawn",
+    "description": "Ho Ho Ho! Visit Santa on Skylawn every Sunday until Christmas! 🎅",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b104615d572fa8305da6316_Snow%20Baby.jpg"
+  },
+  {
+    "name": "Monarch Chamber Players: Holiday Magic",
+    "externalId": "6ae3a4fd6dc95172f41085e9",
+    "type": "event",
+    "startDate": 1797814800000,
+    "endDate": 1797818400000,
+    "showDate": 1797141600000,
+    "location": "penthouse",
+    "description": "Join us in Penthouse for a Holiday-themed concert by Monarch Chamber Players!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ae3a479b5d9050bcbbe7f2d_web%20use.jpg"
+  },
+  {
+    "name": "Blue October: The Foiled 20th Anniversary World Tour",
+    "externalId": "6a07ded15727ff85004a309c",
+    "type": "event",
+    "startDate": 1797818400000,
+    "endDate": 1797832799999,
+    "showDate": 1797141600000,
+    "location": "713-music-hall",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a07debf9033f602efb544c1_onltikajx2d9qpgroi6k.jpg"
   }
 ]
