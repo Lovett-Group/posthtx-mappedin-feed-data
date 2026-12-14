@@ -33,71 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "DJ Night — Marie Vaunt",
-    "externalId": "6ac6c57dec746353bf63490b",
-    "type": "event",
-    "startDate": 1797134400000,
-    "endDate": 1797152400000,
-    "showDate": 1796450400000,
-    "location": "art-club",
-    "description": "Marie Vaunt joins us at Art Club for a night of techno.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
-  },
-  {
-    "name": "Eden Church Houston: Sunday Service",
-    "externalId": "67ad0cca3430a3bc450b472e",
-    "type": "event",
-    "startDate": 1797172200000,
-    "endDate": 1797186600000,
-    "showDate": 1796536800000,
-    "location": "z-atrium",
-    "description": "Join Eden Church for service every Sunday!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
-  },
-  {
-    "name": "Gem Mint Cardshow - Day 2",
-    "externalId": "6aff2258fe3303bec31b6dff",
-    "type": "event",
-    "startDate": 1797177600000,
-    "endDate": 1797206400000,
-    "showDate": 1796536800000,
-    "location": "the-office",
-    "description": "Come join us at the Gem Mint Cardshow for two days filled with all things trading cards and memorabilia!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68ba1bcf29931cb80084f5da_thumbnail__W9A1184.webp"
-  },
-  {
-    "name": "The Snowflake Market - A Christmas Snack Market",
-    "externalId": "6ac7c8647117f6ba6a56c77e",
-    "type": "event",
-    "startDate": 1797179400000,
-    "endDate": 1797204600000,
-    "showDate": 1796536800000,
-    "location": "x-atrium",
-    "description": "Visit The Snowflake Market, a curated Christmas snack market and holiday shopping experience featuring local artisans, boutiques, bakers, makers, and small businesses from across Houston.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac7d04fa1251954c34d88d7_snowflake-market-1200x800.jpg"
-  },
-  {
-    "name": "Snowy Santa Sundays",
-    "externalId": "6b1042b77360caa2c6347f99",
-    "type": "event",
-    "startDate": 1797202800000,
-    "endDate": 1797213600000,
-    "showDate": 1796536800000,
-    "location": "skylawn",
-    "description": "Ho Ho Ho! Visit Santa on Skylawn every Sunday until Christmas! 🎅",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b104615d572fa8305da6316_Snow%20Baby.jpg"
-  },
-  {
-    "name": "David Bisbal - Tour Eternos 2026",
-    "externalId": "6a2a7aeca279a3e874d4264c",
-    "type": "event",
-    "startDate": 1797213600000,
-    "endDate": 1797227999999,
-    "showDate": 1796536800000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a2a7ad8bf2797708e07644b_65a47f8e-6696-4003-a33c-179363c8c1d1_TABLET_LANDSCAPE_LARGE_16_9.webp"
-  },
-  {
     "name": "Holiday Matcha Workshop | Pistachio's x Oora Matcha",
     "externalId": "6b0712f51ff724d4911c6054",
     "type": "event",
@@ -258,5 +193,27 @@
     "showDate": 1797141600000,
     "location": "713-music-hall",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a07debf9033f602efb544c1_onltikajx2d9qpgroi6k.jpg"
+  },
+  {
+    "name": "Movie Night on the Lawn: Elf",
+    "externalId": "68bb5744568975cfd0a1e76c",
+    "type": "event",
+    "startDate": 1797901200000,
+    "endDate": 1797908400000,
+    "showDate": 1797228000000,
+    "location": "lawn",
+    "description": "Come by POST for Movie Night on the Lawn! For this edition on our rooftop park, Skylawn, we'll be showing 'Elf.'",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68bb5733382cc9a667f82c4f_elf-movie-cast-where-are-they-now.webp"
+  },
+  {
+    "name": "Selestial Sacred Sound Sessions: Winter Solstice - The Light We Carry",
+    "externalId": "6b0d9bda2c2ee0fa00c349e6",
+    "type": "event",
+    "startDate": 1797906600000,
+    "endDate": 1797910200000,
+    "showDate": 1797228000000,
+    "location": "art-club",
+    "description": "Pause. Breathe. Return to your center. Join Reginald and Selena for Selestial Sacred Sound Sessions at the POST HTX.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b06fe02911066433ee73785_selestial-sacred-sound-sessions.jpg"
   }
 ]
