@@ -18,8 +18,8 @@
     "endDate": 1803880740000,
     "showDate": 1796018400000,
     "location": "post-market",
-    "description": "Buy POST Market food hall gift cards (online or in person) and get a $20 bonus card for every $100, up to $60. Bonus cards are emailed to you. Through 2/28/2027.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b1ad839320385e927537f1e_Kiosk%20gift%20card%20cover%20%E2%80%93%201536%C3%971024.png"
+    "description": "Buy POST Market food hall gift cards (online or in person) and get a $20 bonus card for every $100. Bonus cards are emailed to you. Through 2/28/2027.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b20714e31942d55cdb4a90f_Kiosk%20gift%20card%20cover%20v2%20%E2%80%93%201536%C3%971024.png"
   },
   {
     "name": "POST Market Happy Hour",
@@ -31,17 +31,6 @@
     "location": "post-market",
     "description": "Tasty drinks and good vibes at 2 bars. Mon–Fri 3–6 PM",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
-  },
-  {
-    "name": "Holiday Matcha Workshop | Pistachio's x Oora Matcha",
-    "externalId": "6b0712f51ff724d4911c6054",
-    "type": "event",
-    "startDate": 1797296400000,
-    "endDate": 1797303600000,
-    "showDate": 1796623200000,
-    "location": "z-atrium",
-    "description": "Join Pistachio's Coffee and Oora Matcha for special holiday-themed class dedicated to the art of authentic ceremonial matcha.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a4bdf77c85e207f5bf783e1_P00022_web2000w.jpg"
   },
   {
     "name": "Trivia Tuesday: Holiday Shopping Madness",
@@ -161,6 +150,17 @@
     "showDate": 1797055200000,
     "location": "713-music-hall",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69dd9583f9cbca5f9dd6d3c5_onltikajx2d9qpgroi6k.jpg"
+  },
+  {
+    "name": "Eden Church Houston: Sunday Service",
+    "externalId": "67ad0cca3430a3bc450b472e",
+    "type": "event",
+    "startDate": 1797777000000,
+    "endDate": 1797791400000,
+    "showDate": 1797141600000,
+    "location": "z-atrium",
+    "description": "Join Eden Church for service every Sunday!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
   },
   {
     "name": "Snowy Santa Sundays",
