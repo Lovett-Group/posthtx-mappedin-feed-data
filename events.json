@@ -33,28 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "Trivia Tuesday: Holiday Shopping Madness",
-    "externalId": "6b1ab08236235fcb9ca5f313",
-    "type": "event",
-    "startDate": 1797379200000,
-    "endDate": 1797386400000,
-    "showDate": 1796709600000,
-    "location": "post-market",
-    "description": "Join us every Tuesday evening at POST Market for Trivia Tuesdays. Test your knowledge across a wide range of topics, from pop culture and movies to history and sports.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66c8a8f367c7e7fef3b5f6de_1.Trivia%20Night%20-%20Web.webp"
-  },
-  {
-    "name": "Free Zumba Class - Tuesday",
-    "externalId": "66abe0a90447f50739207dfe",
-    "type": "event",
-    "startDate": 1797381000000,
-    "endDate": 1797384600000,
-    "showDate": 1796709600000,
-    "location": "x-atrium",
-    "description": "POST is hosting Free Zumba Classes every 3rd Tuesday of the month!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a425e77a8442a599feb8cee_Zumba.jpg"
-  },
-  {
     "name": "Yoga in Art Club - Winter Solstice Flow: Not If, But When",
     "externalId": "6b04b05057fbcc32f98533b0",
     "type": "event",
@@ -88,6 +66,17 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a0f371747145123c60247e9_web%20banner%201.jpg"
   },
   {
+    "name": "DACAMERA Holiday Performance on Skylawn",
+    "externalId": "6b214d8997c054e4ae273a3c",
+    "type": "event",
+    "startDate": 1797640200000,
+    "endDate": 1797643800000,
+    "showDate": 1796968800000,
+    "location": "skylawn",
+    "description": "Join us as we celebrate the holiday season with DACAMERA",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b214bf7bacb4098938bddf9_Dacamera.jpg"
+  },
+  {
     "name": "Blue October: The Foiled 20th Anniversary World Tour",
     "externalId": "69dd958a9b1f898195274f91",
     "type": "event",
@@ -107,6 +96,17 @@
     "location": "art-club",
     "description": "AC Slater makes his Art Club debut.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
+  },
+  {
+    "name": "Holiday Chess Tournament",
+    "externalId": "6b2169c7692c9befa5b6d213",
+    "type": "event",
+    "startDate": 1797692400000,
+    "endDate": 1797710400000,
+    "showDate": 1797055200000,
+    "location": "northeast-pod",
+    "description": "Join us for a special Holiday chess tournament by Chess Kidz Rock in the Northeast Pod! This tournament is open to players aged K-12 of all skill levels, and awards will be given for beginner, intermediate, and advanced participants. Registration begins at 9AM on entry to the tournament and sign-up is $20 per player. The first round starts at 10—See you there!♟️",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a2c73b7216d9446388cbb9b_673275b15893f71eaf52dbcc_Perfect%20Team%20Play%2C%20Inc_Website.webp"
   },
   {
     "name": "BARC Adoption Day: Home for the Holidays",
@@ -129,6 +129,17 @@
     "location": "the-office",
     "description": "Monster Meadow Art Mart is a free-to-attend curated art market featuring local illustrators, designers, crafters, and treat makers!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b16d6bdb25bf3618a5a3c54_banner.jpg"
+  },
+  {
+    "name": "DJ Night — A Tribute to Juan Atkins",
+    "externalId": "6b218cc8458bba06281f2529",
+    "type": "event",
+    "startDate": 1797732000000,
+    "endDate": 1797753600000,
+    "showDate": 1797055200000,
+    "location": "art-club",
+    "description": "Art Club pays homage to the legacy of Detroit Techno founder Juan Atkins, featuring a screening of 'God Said Give 'Em Drum Machines'.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b048de286ac3c5a23686923_Club-65_web.jpg"
   },
   {
     "name": "Frank Sinatra Tribute Band Rooftop Concert",
@@ -215,5 +226,26 @@
     "location": "art-club",
     "description": "Pause. Breathe. Return to your center. Join Reginald and Selena for Selestial Sacred Sound Sessions at the POST HTX.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b06fe02911066433ee73785_selestial-sacred-sound-sessions.jpg"
+  },
+  {
+    "name": "Free Spanish Yoga Class",
+    "externalId": "6b07ae60a99ca49c00cb462c",
+    "type": "event",
+    "startDate": 1798074000000,
+    "endDate": 1798077600000,
+    "showDate": 1797400800000,
+    "description": "All levels free yoga IN SPANISH.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/670060b50e71b2e308266ad6_processed-B9516666-F10C-402B-8176-E4E92E3F2176.webp"
+  },
+  {
+    "name": "Movie Night on the Lawn: The Polar Express",
+    "externalId": "6a5a6956a8cad79f797c7685",
+    "type": "event",
+    "startDate": 1798074000000,
+    "endDate": 1798081200000,
+    "showDate": 1797400800000,
+    "location": "lawn",
+    "description": "Come by POST for Movie Night on the Lawn! For this edition on our rooftop park, we'll be showing 'The Polar Express.'",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a5a68cea8cad79f797c25fd_The-Polar-Express-Movie.jpg"
   }
 ]
