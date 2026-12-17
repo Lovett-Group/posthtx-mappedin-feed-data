@@ -33,17 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "Yoga in Art Club - Winter Solstice Flow: Not If, But When",
-    "externalId": "6b04b05057fbcc32f98533b0",
-    "type": "event",
-    "startDate": 1797474600000,
-    "endDate": 1797478200000,
-    "showDate": 1796796000000,
-    "location": "art-club",
-    "description": "Join us at Art Club for a special Winter Solstice Flow inspired by Rudyard Kipling's poem \"If.\"",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b04afd6d1c5065514b2dca0_web%20use.jpg"
-  },
-  {
     "name": "Holiday Edition: Unwind & Stretch with BendiCarmen",
     "externalId": "6aecd964609b9de2437e8e9d",
     "type": "event",
@@ -258,5 +247,16 @@
     "location": "lawn",
     "description": "Come by POST for Movie Night on the Lawn! For this edition on our rooftop park, we'll be showing 'The Polar Express.'",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a5a68cea8cad79f797c25fd_The-Polar-Express-Movie.jpg"
+  },
+  {
+    "name": "Christmas Eve on Skylawn",
+    "externalId": "6b1c322be2cca2c12a6f8ca0",
+    "type": "event",
+    "startDate": 1798160400000,
+    "endDate": 1798164000000,
+    "showDate": 1797487200000,
+    "location": "skylawn",
+    "description": "Join us for a rooftop Christmas Eve concert hosted by Eden Church!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b200e8e8fb5a69b968cb44f_Eden.png"
   }
 ]
