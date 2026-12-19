@@ -33,27 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "DACAMERA Holiday Performance on Skylawn",
-    "externalId": "6b214d8997c054e4ae273a3c",
-    "type": "event",
-    "startDate": 1797640200000,
-    "endDate": 1797643800000,
-    "showDate": 1796968800000,
-    "location": "skylawn",
-    "description": "Join us as we celebrate the holiday season with DACAMERA",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b214bf7bacb4098938bddf9_Dacamera.jpg"
-  },
-  {
-    "name": "Blue October: The Foiled 20th Anniversary World Tour",
-    "externalId": "69dd958a9b1f898195274f91",
-    "type": "event",
-    "startDate": 1797645600000,
-    "endDate": 1797659999999,
-    "showDate": 1796968800000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69dd9583f9cbca5f9dd6d3c5_onltikajx2d9qpgroi6k.jpg"
-  },
-  {
     "name": "DJ Night — AC Slater",
     "externalId": "6ac817de95c5db28f98f1e46",
     "type": "event",
@@ -236,5 +215,16 @@
     "location": "skylawn",
     "description": "Join us for a rooftop Christmas Eve concert hosted by Eden Church!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b200e8e8fb5a69b968cb44f_Eden.png"
+  },
+  {
+    "name": "Karaoke Night: Saturday Mic Fever",
+    "externalId": "6b060886603905afe06cc965",
+    "type": "event",
+    "startDate": 1798333200000,
+    "endDate": 1798344000000,
+    "showDate": 1797660000000,
+    "location": "the-docks",
+    "description": "Sing your heart out at a special Saturday night edition of Karaoke Night on the Docks!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/683766e324e89ebd1cbba0c0_20250528_SNF_WEBSITE%20(edit).webp"
   }
 ]
