@@ -33,39 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "DJ Night — AC Slater",
-    "externalId": "6ac817de95c5db28f98f1e46",
-    "type": "event",
-    "startDate": 1797652800000,
-    "endDate": 1797670800000,
-    "showDate": 1796968800000,
-    "location": "art-club",
-    "description": "AC Slater makes his Art Club debut.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6ac6c54d6fedd9c8c7bd6815_id_491_52eb0a79-77b6-4ecd-123456789eef-2ab857ee30e7.webp"
-  },
-  {
-    "name": "Holiday Chess Tournament",
-    "externalId": "6b2169c7692c9befa5b6d213",
-    "type": "event",
-    "startDate": 1797692400000,
-    "endDate": 1797710400000,
-    "showDate": 1797055200000,
-    "location": "northeast-pod",
-    "description": "Join us for a special Holiday chess tournament by Chess Kidz Rock in the Northeast Pod! This tournament is open to players aged K-12 of all skill levels, and awards will be given for beginner, intermediate, and advanced participants. Registration begins at 9AM on entry to the tournament and sign-up is $20 per player. The first round starts at 10—See you there!♟️",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a2c73b7216d9446388cbb9b_673275b15893f71eaf52dbcc_Perfect%20Team%20Play%2C%20Inc_Website.webp"
-  },
-  {
-    "name": "BARC Adoption Day: Home for the Holidays",
-    "externalId": "69b67433d3505af04aae2427",
-    "type": "event",
-    "startDate": 1797699600000,
-    "endDate": 1797714000000,
-    "showDate": 1797055200000,
-    "location": "x-atrium",
-    "description": "Come visit BARC Animal Shelter & Adoptions for an adorable adoption event in our X Atrium!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68388883a4ed16c6ff7c043d_barc-adoption-day%20(1).webp"
-  },
-  {
     "name": "Monster Meadow Art Mart",
     "externalId": "6b16d7a2821a72b59fa88d97",
     "type": "event",
@@ -86,27 +53,6 @@
     "location": "art-club",
     "description": "Art Club pays homage to the legacy of Detroit Techno founder Juan Atkins, featuring a screening of 'God Said Give 'Em Drum Machines'.",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b048de286ac3c5a23686923_Club-65_web.jpg"
-  },
-  {
-    "name": "Frank Sinatra Tribute Band Rooftop Concert",
-    "externalId": "6a7a2de6f524d66f8e4df76e",
-    "type": "event",
-    "startDate": 1797732000000,
-    "endDate": 1797739200000,
-    "showDate": 1797055200000,
-    "location": "outpost",
-    "description": "Enjoy a spectacular performance of 'The Classic Gentleman,' a Frank Sinatra tribute by Rickey Davis. Set against the breathtaking backdrop of Houston's skyline, our rooftop pavilion, Outpost, offers the perfect setting for this unforgettable experience.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a7a2d77bbe50531923d7323_web%20use.jpg"
-  },
-  {
-    "name": "Blue October: The Foiled 20th Anniversary World Tour",
-    "externalId": "69dd9604c4eaebcba38f78f7",
-    "type": "event",
-    "startDate": 1797732000000,
-    "endDate": 1797746399999,
-    "showDate": 1797055200000,
-    "location": "713-music-hall",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/69dd9583f9cbca5f9dd6d3c5_onltikajx2d9qpgroi6k.jpg"
   },
   {
     "name": "Eden Church Houston: Sunday Service",
@@ -226,5 +172,16 @@
     "location": "the-docks",
     "description": "Sing your heart out at a special Saturday night edition of Karaoke Night on the Docks!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/683766e324e89ebd1cbba0c0_20250528_SNF_WEBSITE%20(edit).webp"
+  },
+  {
+    "name": "Gingerbread Decorating Social by Shakkar Croissanterie",
+    "externalId": "6b25867524d934acf346ef43",
+    "type": "event",
+    "startDate": 1798416000000,
+    "endDate": 1798423200000,
+    "showDate": 1797746400000,
+    "location": "skylawn",
+    "description": "Join us for a family-style gingerbread decorating class Sunday morning with Shakkar Croissanterie",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b25866d3c4221dba4e0d47e_Shakkar%20Gingerbread%20Social%20-%20Events%20Page%202400x1600.jpg"
   }
 ]
