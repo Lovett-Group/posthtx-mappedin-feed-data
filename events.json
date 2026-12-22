@@ -33,28 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "Movie Night on the Lawn: Elf",
-    "externalId": "68bb5744568975cfd0a1e76c",
-    "type": "event",
-    "startDate": 1797901200000,
-    "endDate": 1797908400000,
-    "showDate": 1797228000000,
-    "location": "lawn",
-    "description": "Come by POST for Movie Night on the Lawn! For this edition on our rooftop park, Skylawn, we'll be showing 'Elf.'",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/68bb5733382cc9a667f82c4f_elf-movie-cast-where-are-they-now.webp"
-  },
-  {
-    "name": "Selestial Sacred Sound Sessions: Winter Solstice - The Light We Carry",
-    "externalId": "6b0d9bda2c2ee0fa00c349e6",
-    "type": "event",
-    "startDate": 1797906600000,
-    "endDate": 1797910200000,
-    "showDate": 1797228000000,
-    "location": "art-club",
-    "description": "Pause. Breathe. Return to your center. Join Reginald and Selena for Selestial Sacred Sound Sessions at the POST HTX.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b06fe02911066433ee73785_selestial-sacred-sound-sessions.jpg"
-  },
-  {
     "name": "Trivia Tuesday: Holiday Music and More",
     "externalId": "6b2822432f08002223a49b28",
     "type": "event",
