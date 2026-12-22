@@ -48,7 +48,7 @@
     "externalId": "6b23084486031f7d142d84f2",
     "type": "event",
     "startDate": 1797985800000,
-    "endDate": 1798005599999,
+    "endDate": 1797991200000,
     "showDate": 1797314400000,
     "location": "skylawn",
     "description": "Join us for a holiday-themed Live Band on the Lawn, featuring Brooklyn Gabriel!",
@@ -85,6 +85,17 @@
     "location": "skylawn",
     "description": "Join us for a rooftop Christmas Eve concert hosted by Eden Church!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b200e8e8fb5a69b968cb44f_Eden.png"
+  },
+  {
+    "name": "POST Holiday Movie Marathon",
+    "externalId": "6b2ab0598ced93cf0f3316eb",
+    "type": "event",
+    "startDate": 1798304400000,
+    "endDate": 1798426800000,
+    "showDate": 1797660000000,
+    "location": "skylawn-room",
+    "description": "Wrap up 2026 with Holiday Movie Marathon featuring holiday classics for the whole family!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b2ad2670e48f288eed7b757_web%20use.jpg"
   },
   {
     "name": "Karaoke Night: Saturday Mic Fever",
