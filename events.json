@@ -33,16 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "Free Spanish Yoga Class",
-    "externalId": "6b07ae60a99ca49c00cb462c",
-    "type": "event",
-    "startDate": 1798074000000,
-    "endDate": 1798077600000,
-    "showDate": 1797400800000,
-    "description": "All levels free yoga IN SPANISH.",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/670060b50e71b2e308266ad6_processed-B9516666-F10C-402B-8176-E4E92E3F2176.webp"
-  },
-  {
     "name": "Christmas Eve on Skylawn",
     "externalId": "6b1c322be2cca2c12a6f8ca0",
     "type": "event",
@@ -96,5 +86,27 @@
     "location": "skylawn",
     "description": "Join us for a family-style gingerbread decorating class Sunday morning with Shakkar Croissanterie",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b25866d3c4221dba4e0d47e_Shakkar%20Gingerbread%20Social%20-%20Events%20Page%202400x1600.jpg"
+  },
+  {
+    "name": "POST New Year's Eve Celebration 2026",
+    "externalId": "6b0d8a168cdb1fcaa62b1bf1",
+    "type": "event",
+    "startDate": 1798772400000,
+    "endDate": 1798790400000,
+    "showDate": 1798092000000,
+    "location": "skylawn",
+    "description": "New Year's Eve Celebration with a Sparkling Midnight Fireworks Show overlooking the Downtown Houston skyline",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f50739208408_WinterWonderlawn%2BFireworks-eventbrite.jpg"
+  },
+  {
+    "name": "Art Club NYE feat. Matthew Dear",
+    "externalId": "6b20450651a95b5addd7f488",
+    "type": "event",
+    "startDate": 1798776000000,
+    "endDate": 1798794000000,
+    "showDate": 1798092000000,
+    "location": "art-club",
+    "description": "Art Club lights up for it's New Year's Eve party, featuring Matthew Dear!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b2044bdce1d36d07789c55b_Screenshot%202026-12-14%20132301.png"
   }
 ]
