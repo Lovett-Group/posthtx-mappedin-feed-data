@@ -33,17 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "Christmas Eve on Skylawn",
-    "externalId": "6b1c322be2cca2c12a6f8ca0",
-    "type": "event",
-    "startDate": 1798160400000,
-    "endDate": 1798164000000,
-    "showDate": 1797487200000,
-    "location": "skylawn",
-    "description": "Join us for a rooftop Christmas Eve concert hosted by Eden Church!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b200e8e8fb5a69b968cb44f_Eden.png"
-  },
-  {
     "name": "POST Holiday Movie Marathon",
     "externalId": "6b2ab0598ced93cf0f3316eb",
     "type": "event",
