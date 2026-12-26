@@ -97,5 +97,16 @@
     "location": "art-club",
     "description": "Art Club lights up for it's New Year's Eve party, featuring Matthew Dear!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b2044bdce1d36d07789c55b_Screenshot%202026-12-14%20132301.png"
+  },
+  {
+    "name": "Coffee and Cars",
+    "externalId": "6a39498dca443063103bcee4",
+    "type": "event",
+    "startDate": 1798902000000,
+    "endDate": 1798909200000,
+    "showDate": 1798264800000,
+    "location": "parking-east",
+    "description": "Come out and enjoy an amazing display of machines at POST!",
+    "imageKey": "https://uploads-ssl.webflow.com/60754790876509970970cb53/629e7fa03c908d01d15b1f65_DJI_0179-1200w.jpg"
   }
 ]
