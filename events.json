@@ -44,17 +44,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b2ad2670e48f288eed7b757_web%20use.jpg"
   },
   {
-    "name": "Karaoke Night: Saturday Mic Fever",
-    "externalId": "6b060886603905afe06cc965",
-    "type": "event",
-    "startDate": 1798333200000,
-    "endDate": 1798344000000,
-    "showDate": 1797660000000,
-    "location": "the-docks",
-    "description": "Sing your heart out at a special Saturday night edition of Karaoke Night on the Docks!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/683766e324e89ebd1cbba0c0_20250528_SNF_WEBSITE%20(edit).webp"
-  },
-  {
     "name": "Eden Church Houston: Sunday Service",
     "externalId": "67ad0cca3430a3bc450b472e",
     "type": "event",
