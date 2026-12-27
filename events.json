@@ -55,6 +55,17 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
   },
   {
+    "name": "Moms in Motion",
+    "externalId": "6b3133e8fe2458d251402b53",
+    "type": "event",
+    "startDate": 1798401600000,
+    "endDate": 1798410600000,
+    "showDate": 1797746400000,
+    "location": "training-room",
+    "description": "Join us for a Mom & Baby Workout Class!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a4e7d979b33e1a46f297cc3_web%20banner.jpg"
+  },
+  {
     "name": "Gingerbread Decorating Social by Shakkar Croissanterie",
     "externalId": "6b25867524d934acf346ef43",
     "type": "event",
@@ -64,6 +75,17 @@
     "location": "skylawn",
     "description": "Join us for a family-style gingerbread decorating class Sunday morning with Shakkar Croissanterie",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b25866d3c4221dba4e0d47e_Shakkar%20Gingerbread%20Social%20-%20Events%20Page%202400x1600.jpg"
+  },
+  {
+    "name": "Trivia Tuesday: 2026 Milestones and Memories",
+    "externalId": "6b311ac28ed3f69139850b3d",
+    "type": "event",
+    "startDate": 1798588800000,
+    "endDate": 1798596000000,
+    "showDate": 1797919200000,
+    "location": "post-market",
+    "description": "Join us every Tuesday evening at POST Market for Trivia Tuesdays. Test your knowledge across a wide range of topics, from pop culture and movies to history and sports.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66c8a8f367c7e7fef3b5f6de_1.Trivia%20Night%20-%20Web.webp"
   },
   {
     "name": "POST New Year's Eve Celebration 2026",
