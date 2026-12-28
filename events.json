@@ -33,50 +33,6 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b19ba8f419b9e0eff9860b3_post-market-happy-hour.jpg"
   },
   {
-    "name": "POST Holiday Movie Marathon",
-    "externalId": "6b2ab0598ced93cf0f3316eb",
-    "type": "event",
-    "startDate": 1798304400000,
-    "endDate": 1798426800000,
-    "showDate": 1797660000000,
-    "location": "skylawn-room",
-    "description": "Wrap up 2026 with Holiday Movie Marathon featuring holiday classics for the whole family!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b2ad2670e48f288eed7b757_web%20use.jpg"
-  },
-  {
-    "name": "Eden Church Houston: Sunday Service",
-    "externalId": "67ad0cca3430a3bc450b472e",
-    "type": "event",
-    "startDate": 1798381800000,
-    "endDate": 1798396200000,
-    "showDate": 1797746400000,
-    "location": "z-atrium",
-    "description": "Join Eden Church for service every Sunday!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
-  },
-  {
-    "name": "Moms in Motion",
-    "externalId": "6b3133e8fe2458d251402b53",
-    "type": "event",
-    "startDate": 1798401600000,
-    "endDate": 1798410600000,
-    "showDate": 1797746400000,
-    "location": "training-room",
-    "description": "Join us for a Mom & Baby Workout Class!",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6a4e7d979b33e1a46f297cc3_web%20banner.jpg"
-  },
-  {
-    "name": "Gingerbread Decorating Social by Shakkar Croissanterie",
-    "externalId": "6b25867524d934acf346ef43",
-    "type": "event",
-    "startDate": 1798416000000,
-    "endDate": 1798423200000,
-    "showDate": 1797746400000,
-    "location": "skylawn",
-    "description": "Join us for a family-style gingerbread decorating class Sunday morning with Shakkar Croissanterie",
-    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/6b25866d3c4221dba4e0d47e_Shakkar%20Gingerbread%20Social%20-%20Events%20Page%202400x1600.jpg"
-  },
-  {
     "name": "Trivia Tuesday: 2026 Milestones and Memories",
     "externalId": "6b311ac28ed3f69139850b3d",
     "type": "event",
@@ -119,5 +75,16 @@
     "location": "parking-east",
     "description": "Come out and enjoy an amazing display of machines at POST!",
     "imageKey": "https://uploads-ssl.webflow.com/60754790876509970970cb53/629e7fa03c908d01d15b1f65_DJI_0179-1200w.jpg"
+  },
+  {
+    "name": "Eden Church Houston: Sunday Service",
+    "externalId": "67ad0cca3430a3bc450b472e",
+    "type": "event",
+    "startDate": 1798986600000,
+    "endDate": 1799001000000,
+    "showDate": 1798351200000,
+    "location": "z-atrium",
+    "description": "Join Eden Church for service every Sunday!",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
   }
 ]
