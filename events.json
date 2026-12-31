@@ -64,5 +64,16 @@
     "location": "z-atrium",
     "description": "Join Eden Church for service every Sunday!",
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
+  },
+  {
+    "name": "Free Zumba Class - Thursday",
+    "externalId": "66abe0a90447f50739207bf0",
+    "type": "event",
+    "startDate": 1799368200000,
+    "endDate": 1799371800000,
+    "showDate": 1798696800000,
+    "location": "x-atrium",
+    "description": "POST is hosting Free Zumba Classes every 1st Thursday! Zumba is a fun class that involves cardio and Latin dance.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66abe0a90447f507392082f3_297A6045-%20Small.jpg"
   }
 ]
