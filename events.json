@@ -66,6 +66,17 @@
     "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/67ad1c077094a2e5706a4936_Eden%20Church%20Houston%20Gathering%20-1200px.webp"
   },
   {
+    "name": "Trivia Tuesday: New Year Resolutions and Fun Facts",
+    "externalId": "6b3824d1f89fe4459bea64cf",
+    "type": "event",
+    "startDate": 1799193600000,
+    "endDate": 1799200800000,
+    "showDate": 1798524000000,
+    "location": "post-market",
+    "description": "Join us every Tuesday evening at POST Market for Trivia Tuesdays. Test your knowledge across a wide range of topics, from pop culture and movies to history and sports.",
+    "imageKey": "https://cdn.prod.website-files.com/66abe0a90447f50739207a39/66c8a8f367c7e7fef3b5f6de_1.Trivia%20Night%20-%20Web.webp"
+  },
+  {
     "name": "Free Zumba Class - Thursday",
     "externalId": "66abe0a90447f50739207bf0",
     "type": "event",
